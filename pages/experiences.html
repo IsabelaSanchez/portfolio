@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experiences - Bela Sanchez Taipe</title>
+  <meta name="description" content="My experiences in different fields">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Doto:wght@700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header class="lliclla">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html" aria-label="Bela Sanchez Taipe — Home">
+        <img src="../images/logo-portrait-hoop.png" alt="" width="72" height="72">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/about.html">About</a></li>
+          <li><a href="../pages/experiences.html" aria-current="page">Experiences</a></li>
+          <li><a href="../pages/cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="control notranslate" id="quechua-button" type="button" translate="no" lang="qu">Runasimi</button>
+        <button class="control" id="a11y-button" aria-expanded="false" aria-controls="a11y-panel">Accessibility</button>
+        <button class="control menu-button" id="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <div class="a11y-panel" id="a11y-panel" hidden>
+        <label><input type="checkbox" id="easy-read"> Easy read</label>
+        <label><input type="checkbox" id="high-contrast"> High contrast</label>
+      </div>
+    </div>
+  </header>
+  <!-- ===== PAGE CONTENT ===== -->
+  <main id="main">
+    <section class="wrap page-header">
+      <div class="stitches" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="row">
+        <img src="../images/logo-experiences-hoop.png" alt="Four people on connected colorful fabric patches, representing community-based experiences, inside an embroidery hoop." width="144" height="144">
+        <div>
+          <h1>Experiences</h1>
+          <p>Threads of research, co-design, teaching, storytelling, and music &amp; art.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" aria-label="Experiences collection">
+      <!-- Filter buttons: data-field must match the data-field on the cards -->
+      <div class="filters" role="group" aria-label="Filter experiences by field">
+        <button type="button" data-field="all" aria-pressed="true">All experiences</button>
+        <button type="button" class="research" data-field="research" aria-pressed="false">Research</button>
+        <button type="button" class="co-design" data-field="co-design" aria-pressed="false">Co-design</button>
+        <button type="button" class="teaching" data-field="teaching" aria-pressed="false">Teaching</button>
+        <button type="button" class="storytelling" data-field="storytelling" aria-pressed="false">Storytelling</button>
+        <button type="button" class="art" data-field="art" aria-pressed="false">Music &amp; Art</button>
+      </div>
+
+      <!-- ===== CARDS =====
+           To add an experience, copy one <article> and change the text.
+           Photo: replace <div class="image">Image placeholder</div> with
+                  <div class="image"><img src="../images/your-photo.jpg" alt="Describe the photo"></div>
+           Link:  replace <span class="link">Link coming soon</span> with
+                  <a class="link" href="https://..." target="_blank">View project ↗</a> -->
+      <div class="cards">
+        <article class="card" data-field="research">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Research experience 1</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="research">Research</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="research">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Research experience 2</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="research">Research</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="research">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Research experience 3</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="research">Research</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="co-design">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Co-design experience 1</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="co-design">Co-design</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="co-design">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Co-design experience 2</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="co-design">Co-design</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="co-design">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Co-design experience 3</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="co-design">Co-design</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="teaching">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Teaching experience 1</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="teaching">Teaching</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="teaching">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Teaching experience 2</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="teaching">Teaching</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="teaching">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Teaching experience 3</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="teaching">Teaching</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="storytelling">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Storytelling experience 1</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="storytelling">Storytelling</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="storytelling">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Storytelling experience 2</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="storytelling">Storytelling</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="storytelling">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Storytelling experience 3</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="storytelling">Storytelling</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="art">
+          <div class="image"><img src="../images/mit-wellesley-toons.png" alt="The MIT-Wellesley Toons singing together with microphones in front of decorated classroom chalkboards." width="1920" height="950" loading="lazy"></div>
+          <div class="body">
+            <h3>MIT-Wellesley Toons</h3>
+            <p>From my first semester in college (Fall 2022) to the end of my college experience (Spring 2026), I was part of the <a href="https://mitwellesleytoons.github.io/" target="_blank" rel="noopener noreferrer">MIT-Wellesley Toons A Cappella Group</a>, the best and only cross-campus a cappella group at MIT, Wellesley, and Olin College!</p>
+            <p><strong>My role:</strong> I sang alto and tenor voice parts in multiple songs.</p>
+            <p><strong>Fun fact:</strong> For our senior year, we have a tradition called “Senior Singout,” where we get the chance to sing a goodbye song to celebrate our time in Toons and college. I sang <span lang="es">“Un Beso y una Flor”</span> by Nino Bravo, becoming the first in 35 years of Toons history to have their Senior Singout song in Spanish!</p>
+            <ul class="tags"><li class="art">Music &amp; Art</li></ul>
+            <a class="link" href="https://youtu.be/Dadec9-Wji8?si=vOlI_B3umdKU40om" target="_blank" rel="noopener noreferrer">Watch my Senior Singout ↗</a>
+          </div>
+        </article>
+        <article class="card" data-field="art">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Music &amp; Art experience 2</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="art">Music &amp; Art</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+        <article class="card" data-field="art">
+          <div class="image">Image placeholder</div>
+          <div class="body">
+            <h3>Music &amp; Art experience 3</h3>
+            <p>Placeholder: a short description of this experience and the community it served.</p>
+            <p><strong>My role:</strong> Placeholder: my role in it.</p>
+            <ul class="tags"><li class="art">Music &amp; Art</li></ul>
+            <span class="link">Link coming soon</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- ===== FOOTER ===== -->
+  <footer><p class="wrap">© Made by Bela · Built with accessibility first and with lots of love.</p></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

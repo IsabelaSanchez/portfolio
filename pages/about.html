@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me</title>
+  <meta name="description" content="My about me page">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Doto:wght@700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header class="lliclla">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html" aria-label="Bela Sanchez Taipe — Home">
+        <img src="../images/logo-portrait-hoop.png" alt="" width="72" height="72">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/about.html" aria-current="page">About</a></li>
+          <li><a href="../pages/experiences.html">Experiences</a></li>
+          <li><a href="../pages/cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="control notranslate" id="quechua-button" type="button" translate="no" lang="qu">Runasimi</button>
+        <button class="control" id="a11y-button" aria-expanded="false" aria-controls="a11y-panel">Accessibility</button>
+        <button class="control menu-button" id="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <div class="a11y-panel" id="a11y-panel" hidden>
+        <label><input type="checkbox" id="easy-read"> Easy read</label>
+        <label><input type="checkbox" id="high-contrast"> High contrast</label>
+      </div>
+    </div>
+  </header>
+  <!-- ===== PAGE CONTENT ===== -->
+  <main id="main">
+    <section class="wrap page-header">
+      <div class="stitches" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="row">
+        <img src="../images/logo-portrait-hoop.png" alt="Bela’s embroidered portrait patch, with braids, hoop earrings, blush and a chakana necklace, inside a flower-decorated hoop." width="144" height="144">
+        <div>
+          <h1>About</h1>
+          <p>Community centered designer, educator and researcher in training.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap prose" aria-labelledby="about-me">
+      <h2 id="about-me">About me</h2>
+      <p>I was born and raised in my Quechua neighborhood in the district of Rímac, in Lima, Peru.</p>
+      <p>Before, I lived in Lenapehoking territory. I am currently based in Massachusett territory.</p>
+      <p>When I build something, four principles ground my vision: accessibility, agency, identity, and curiosity.</p>
+      <p class="note">Placeholder: more about my story will be added here.</p>
+    </section>
+
+    <section class="wrap manifesto-wrap" aria-labelledby="manifesto">
+      <div class="manifesto">
+        <h2 id="manifesto">My Manifesto</h2>
+        <!-- Write your manifesto here: one <p> per line or thought. -->
+        <p>Placeholder: the first line of my manifesto.</p>
+        <p>Placeholder: a second line, short and strong.</p>
+        <p>Placeholder: another belief that guides my work.</p>
+        <p>Placeholder: and one more.</p>
+        <p>Placeholder: a closing line that makes you <strong>feel</strong>.</p>
+      </div>
+      <!-- Image spots: put a photo in the images folder, then replace a placeholder div with
+           <img class="manifesto-photo photo-1" src="../images/your-photo.jpg" alt="Describe the photo"> -->
+      <div class="manifesto-photo photo-1" role="img" aria-label="Image placeholder 1">Image placeholder</div>
+      <div class="manifesto-photo photo-2" role="img" aria-label="Image placeholder 2">Image placeholder</div>
+      <div class="manifesto-photo photo-3" role="img" aria-label="Image placeholder 3">Image placeholder</div>
+    </section>
+  </main>
+  <!-- ===== FOOTER ===== -->
+  <footer><p class="wrap">© Made by Bela · Built with accessibility first and with lots of love.</p></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

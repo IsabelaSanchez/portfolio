@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bela Sanchez Taipe</title>
+  <meta name="description" content="My portfolio's main page">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Doto:wght@700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- My menu -->
+  <header class="lliclla">
+    <div class="wrap header-row">
+      <a class="logo" href="index.html" aria-label="Bela Sanchez Taipe - Home">
+        <img src="images/logo-portrait-hoop.png" alt="" width="72" height="72">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/experiences.html">Experiences</a></li>
+          <li><a href="pages/cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="control notranslate" id="quechua-button" type="button" translate="no" lang="qu">Runasimi</button>
+        <button class="control" id="a11y-button" aria-expanded="false" aria-controls="a11y-panel">Accessibility</button>
+        <button class="control menu-button" id="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <div class="a11y-panel" id="a11y-panel" hidden>
+        <label><input type="checkbox" id="easy-read"> Easy read</label>
+        <label><input type="checkbox" id="high-contrast"> High contrast</label>
+      </div>
+    </div>
+  </header>
+  <!--  Main content  -->
+  <main id="main">
+    <section class="wrap home">
+      <div>
+        <div class="stitches" aria-hidden="true"><span></span><span></span><span></span></div>
+        <button class="hola" id="hola" type="button">
+          <span id="hola-text" lang="es">Hola!</span>
+        </button>
+        <h1>I am Bela<br>Sanchez Taipe.</h1>
+        <p class="lede">Community-centered designer, educator, storyteller &amp; researcher in training.</p>
+        <ul class="places">
+          <li>Living on <a href="https://historycambridge.org/history-hubs/indigenous-peoples/">Massachusett</a> land 🦞</li>
+          <li>Worked on <a href="https://www.smithsonianmag.com/history/true-native-new-yorkers-can-never-truly-reclaim-their-homeland-180970472/">Lenapehoking</a> land 🗽</li>
+          <li>Born &amp; raised in the district of Rímac, Lima, Perú 🇵🇪</li>
+        </ul>
+        <section class="contact" aria-labelledby="contact">
+          <h2 id="contact" class="display">Say hola</h2>
+          <!-- Replace these with your real profile links -->
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </section>
+      </div>
+      <img class="portrait" src="images/main-hoop.webp" width="900" height="929" alt="Bela Sanchez Taipe smiling, wearing colorful hoop earrings and a woven purple top, inside an embroidery hoop with pink flowers.">
+    </section>
+  </main>
+
+  <!-- FOOTER  -->
+  <footer><p class="wrap"> Made by Bela - Built with accessibility first and with lots of love!</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

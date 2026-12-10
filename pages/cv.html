@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Curriculum Vitae</title>
+  <meta name="description" content="Curriculum vitae page">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Doto:wght@700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header class="lliclla">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html" aria-label="Bela Sanchez Taipe — Home">
+        <img src="../images/logo-portrait-hoop.png" alt="" width="72" height="72">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/about.html">About</a></li>
+          <li><a href="../pages/experiences.html">Experiences</a></li>
+          <li><a href="../pages/cv.html" aria-current="page">CV</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="control notranslate" id="quechua-button" type="button" translate="no" lang="qu">Runasimi</button>
+        <button class="control" id="a11y-button" aria-expanded="false" aria-controls="a11y-panel">Accessibility</button>
+        <button class="control menu-button" id="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+      <div class="a11y-panel" id="a11y-panel" hidden>
+        <label><input type="checkbox" id="easy-read"> Easy read</label>
+        <label><input type="checkbox" id="high-contrast"> High contrast</label>
+      </div>
+    </div>
+  </header>
+  <!-- ===== PAGE CONTENT ===== -->
+  <main id="main">
+    <section class="wrap page-header">
+      <div class="stitches" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="row">
+        <img src="../images/logo-cv-hoop.png" alt="A stitched document patch with writing lines inside a flower-decorated embroidery hoop." width="144" height="144">
+        <div>
+          <h1>CV</h1>
+          <p>Community centered designer, educator and researcher in training.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap cv-pdf" aria-label="My CV">
+      <!-- To update your CV, replace the PDF in the files folder with the same name. -->
+      <p><a class="cv-download" href="../files/IsabelaSanchezTaipe_CV.pdf" download>Download my CV (PDF)</a></p>
+      <iframe src="../files/IsabelaSanchezTaipe_CV.pdf" title="Bela Sanchez Taipe CV (PDF)"></iframe>
+    </section>
+  </main>
+  <!-- ===== FOOTER ===== -->
+  <footer><p class="wrap">© Made by Bela · Built with accessibility first and with lots of love.</p></footer>
+  <script src="../script.js"></script>
+</body>
+</html>
